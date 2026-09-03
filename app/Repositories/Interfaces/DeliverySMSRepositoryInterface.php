@@ -1,0 +1,19 @@
+<?php
+
+namespace App\Repositories\Interfaces;
+
+interface DeliverySMSRepositoryInterface
+{
+    /**
+     * @param $command
+     * @param $messageId
+     * @param $msisdn
+     * @param $businessNumber
+     * @param $keyword
+     * @param $content
+     * @param $operatorCode
+     * @param $sessionId
+     * @param $time
+     */
+    public function addDeliverySMSOt($command, $messageId, $msisdn, $businessNumber, $keyword, $content, $operatorCode, $sessionId, $time);
+}

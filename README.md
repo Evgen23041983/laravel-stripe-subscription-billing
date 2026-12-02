@@ -4,6 +4,8 @@ Headless **Laravel 13 / PHP 8.3** API that runs the full lifecycle of a paid web
 
 It is a sanitized snapshot of a production system (brand names, domains and partner identifiers replaced with fictional ones — `Lumora`, `NovaCore`, `AffNet`). The business logic, data model and tests are real.
 
+> **Need Stripe fixed or built in your Laravel app?** I take fixed-scope jobs on Fiverr: [Stripe webhook and payment fixes for Laravel](https://www.fiverr.com/evgen_2304/integrate-stripe-payments-subscriptions-and-webhooks-in-php-laravel)
+
 ## What it does
 
 ```
